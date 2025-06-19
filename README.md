@@ -11,7 +11,7 @@
 
 ## <img width="26" height="26" src="https://img.icons8.com/ios-filled/50/888888/user-male-circle.png" alt="about-icon"/> About Me
 
-I'm Devendra, As a first-year BCA student and future software engineer, I build software that is functional, fast, well-designed, and sustainable. I use my skills in MERN Stack web development and Data Structures & Algorithms (Java & C++) to create new solutions that help make tomorrow's technology better and more environmentally friendly.
+I'm Devendra, As a second-year BCA student and future software engineer, I build software that is functional, fast, well-designed, and sustainable. I use my skills in MERN Stack web development and Data Structures & Algorithms (Java & C++) to create new solutions that help make tomorrow's technology better and more environmentally friendly.
 
 ## <img width="26" height="26" src="https://img.icons8.com/ios-filled/50/888888/development-skill.png" alt="skills-icon"/> Skills & Technologies
 
