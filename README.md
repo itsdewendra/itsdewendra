@@ -1,4 +1,4 @@
-![Banner](https://media.licdn.com/dms/image/v2/D4D16AQHrXVtO9OmDog/profile-displaybackgroundimage-shrink_350_1400/B4DZafmGCnHEAY-/0/1746434286359?e=1752710400&v=beta&t=cquyPoTwJC3j7u1jNu8hRPmeoWTusSztMRSBn340mSQ)
+![Banner](./banner.png)
 
 <h1 align="center">Devendra Suryavanshi</h1>
 
