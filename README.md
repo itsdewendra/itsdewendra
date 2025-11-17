@@ -1,4 +1,4 @@
-![Banner](./banner.png)
+![Banner](./banner_1.png)
 
 <h1 align="center">Devendra Suryavanshi</h1>
 
