@@ -17,10 +17,6 @@ Final-year BCA student and software engineer building full-stack web systems and
 #### Activity
 
 <p>
-  <a href="https://github.com/itsdewendra?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/itsdewendra&query=$.public_repos&label=Public+Repos&style=flat-square&color=27272A&labelColor=18181B" /><img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/itsdewendra&query=$.public_repos&label=Public+Repos&style=flat-square&color=E4E4E7&labelColor=F4F4F5" alt="Public Repositories" /></picture></a>
-</p>
-
-<p>
   <a href="https://github.com/itsdewendra"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=itsdewendra&show_icons=true&hide_rank=true&hide=issues&hide_border=true&disable_animations=true&custom_title=GitHub&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA&icon_color=F4F4F5" /><img height="155" src="https://github-readme-stats.vercel.app/api?username=itsdewendra&show_icons=true&hide_rank=true&hide=issues&hide_border=true&disable_animations=true&custom_title=GitHub&bg_color=00000000&title_color=09090B&text_color=52525B&icon_color=09090B" alt="GitHub Activity" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/itsdewendra?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=itsdewendra&layout=compact&langs_count=6&hide_border=true&disable_animations=true&custom_title=Languages&bg_color=00000000&title_color=F4F4F5&text_color=A1A1AA" /><img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsdewendra&layout=compact&langs_count=6&hide_border=true&disable_animations=true&custom_title=Languages&bg_color=00000000&title_color=09090B&text_color=52525B" alt="Top Languages" /></picture></a>
 </p>
 
