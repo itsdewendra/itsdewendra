@@ -2,22 +2,23 @@
 
 ### Devendra Suryavanshi
 
-Final-year BCA student and backend-focused software engineer with hands-on experience building and maintaining production software across microservices, distributed locks, Redis caching, session security, and full-stack web systems. Experienced in Node.js, TypeScript, Express.js, React, Next.js, Vue.js, MongoDB, Redis, and Firebase, and co-built [Codeforces Lite](https://github.com/MaanasSehgal/Codeforces-Lite) (`10K+` users).
+I'm a backend-focused software engineer with hands-on experience developing and maintaining production software, along with a strong foundation in full-stack development. Experienced in Node.js, TypeScript, React, Next.js, MongoDB, Redis, and Firebase. Co-built [Codeforces Lite](https://github.com/MaanasSehgal/Codeforces-Lite), a developer tool used by 10K+ users.
 
 #### Experience
 
-- **[TLE Eliminators](https://www.linkedin.com/company/76532036/) · Full Stack Developer Intern** (`Jan 2026 – Oct 2026`): Architected distributed session auth across microservices (`Redis` locks, `MaxMind`), built a `Cloudflare Workers` proxy and multi-platform stats sync engine (`-60%` redundant queries), and engineered POTD scoring.
-- **[Evoltsoft Technologies](https://www.linkedin.com/company/106603676/) · Full Stack Developer Intern** (`Jul 2025 – Jan 2026`): Modeled a Weighted Linear Regression analytics engine, reduced `Firebase` API latency from `~1.1s` to `~700ms`, and shipped `100%` `Vue-i18n` localization.
+- **[TLE Eliminators](https://www.linkedin.com/company/76532036/) · Full Stack Developer Intern** (`Jan 2026 – Sept 2026`): Architected *distributed session-based authentication* across `Node.js` microservices using `Redis` distributed locks, device fingerprinting, `MaxMind` IP-geolocation with impossible-travel detection, and auto LRU deactivation of inactive sessions to secure `200K+` users; built an end-to-end *proxy backend* with `Cloudflare Workers`, `Google Apps Script`, and Cloudflare edge caching; engineered a *multi-platform coding stats sync engine* (LeetCode, Codeforces, CodeChef, AtCoder) with 12-hour sliding-window `Redis` caching; and developed timezone-resilient *Problem of the Day (POTD)* and *decay-score leaderboard* systems for subscribed cohorts.
+- **[Evoltsoft Technologies](https://www.linkedin.com/company/106603676/) · Full Stack Web Developer Intern** (`Jul 2025 – Jan 2026`): Modeled a *Weighted Linear Regression (WLR) location analytics engine* forecasting 7-day regional trends, optimized `Firebase` query pipelines via batch updates and asynchronous worker queues to reduce high-volume API latency from `~1.1s` to `~700ms`, and implemented `Vue-i18n` for `100%` localization coverage while resolving `15+` issues across `3` microservices.
 
 #### Projects
 
-- **[Codeforces Lite](https://github.com/itsdewendra/Codeforces-Lite)**: Browser extension ([Chrome](https://chromewebstore.google.com/detail/hgcgfmgjkfjmhoebifgmbfipinkkjgco?utm_source=item-share-cb), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/codeforces-lite/)) integrating a Monaco editor, local solution storage, language switching, and practice timer into Codeforces.
-- **[PurePick](https://github.com/itsdewendra/PurePick)**: Consumer product scanner combining dual-image OCR, 2D-DCT perceptual hashing, barcode lookup, and server-side Gemini ingredient scoring (`Next.js`, `Express`, `MongoDB`).
-- **[Project-Sentinel](https://github.com/itsdewendra/Project-Sentinel)**: Stateful session security engine enforcing device fingerprinting, impossible-travel checks, adaptive OTP MFA, and concurrency limits (`React`, `Express`, `Redis`, `BullMQ`).
+- **[Codeforces Lite](https://github.com/itsdewendra/Codeforces-Lite)**: Co-developed browser extension ([Chrome](https://chromewebstore.google.com/detail/hgcgfmgjkfjmhoebifgmbfipinkkjgco), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/codeforces-lite/)) serving `10,000+` users and `752.6K+` code executions across 9 languages, adding a Monaco editor, local code storage, custom templates, and a customizable dark theme to Codeforces (`TypeScript`, `React`, `Zustand`, `Judge0`).
+- **[PurePick](https://github.com/itsdewendra/PurePick)**: Product intelligence platform that analyzes food, beverage, body-care, and inhalable packaging via photos and barcodes to extract ingredients, nutrition, and dates, evaluate health and environmental impact, suggest alternatives, and support product Q&A (`Next.js`, `TypeScript`, `Express`, `Socket.IO`, `MongoDB`, `Google Gemini`).
+- **[Project-Sentinel](https://github.com/itsdewendra/Project-Sentinel)**: Identity-threat detection and stateful session-management engine enforcing device fingerprinting, impossible-travel detection, risk scoring, adaptive OTP-based MFA, and session concurrency limits (`TypeScript`, `React`, `Express`, `MongoDB`, `Redis`, `BullMQ`, `JWT`).
 
 #### Recognition
 
-[3rd Place - All India, Frontend Battle '24](https://lnkd.in/p/dSTDidpy) (WebnD Hackathon, IIT Bhubaneswar) · [PRASUNETHON '24](https://drive.google.com/file/d/1V9gADMpxfDNr59uAlp3B4epZRkucD_gR/view?usp=sharing) · `1,350+` DSA problems solved (`620+` LeetCode, Peak `1,612` · Codeforces Pupil `1266` · 2-Star CodeChef)
+- **Hackathons**: [3rd Place, All India - Frontend Battle '24](https://lnkd.in/p/dSTDidpy) (WebnD Hackathon, IIT Bhubaneswar) · [PRASUNETHON '24 Hackathon](https://drive.google.com/file/d/1V9gADMpxfDNr59uAlp3B4epZRkucD_gR/view?usp=sharing)
+- **Competitive Programming**: `1,350+` problems solved across multiple platforms (`620+` LeetCode, peak `1,612`; Codeforces Pupil `1266`; 2-Star CodeChef)
 
 #### Activity
 
